@@ -1,0 +1,67 @@
+$date
+  Sun Sep 28 18:46:03 2025
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_mux4bit $end
+$var reg 10 ! sw[9:0] $end
+$var reg 10 " led[9:0] $end
+$var reg 7 # hex0[6:0] $end
+$var reg 7 $ hex1[6:0] $end
+$scope module uut $end
+$var reg 10 % sw[9:0] $end
+$var reg 10 & led[9:0] $end
+$var reg 7 ' hex0[6:0] $end
+$var reg 7 ( hex1[6:0] $end
+$var reg 4 ) a[3:0] $end
+$var reg 4 * b[3:0] $end
+$var reg 1 + sel $end
+$var reg 4 , y[3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b0001011010 !
+b0000001010 "
+b1111111 #
+b1111111 $
+b0001011010 %
+b0000001010 &
+b1111111 '
+b1111111 (
+b1010 )
+b0101 *
+0+
+b1010 ,
+#100000000
+b1001011010 !
+b0000000101 "
+b1001011010 %
+b0000000101 &
+1+
+b0101 ,
+#200000000
+b0000001111 !
+b0000001111 "
+b0000001111 %
+b0000001111 &
+b1111 )
+b0000 *
+0+
+b1111 ,
+#300000000
+b1000001111 !
+b0000000000 "
+b1000001111 %
+b0000000000 &
+1+
+b0000 ,
+#400000000

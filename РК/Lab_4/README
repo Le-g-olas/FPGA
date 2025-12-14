@@ -1,0 +1,4 @@
+ghdl -a mux_4bit_2to1.vhd
+ghdl -a decoder_7seg.vhd
+ghdl -a lab_main.vhd
+ghdl -e lab_main

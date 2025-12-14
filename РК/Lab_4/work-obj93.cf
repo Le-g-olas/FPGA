@@ -1,0 +1,8 @@
+v 4
+file . "lab_main.vhd" "b198f7550393a6720c3999269bcfc4b1911ee252" "20251005164828.473":
+  entity decoder_7seg at 1( 0) + 0 on 23;
+  architecture rtl of decoder_7seg at 15( 401) + 0 on 24;
+  entity mux_4bit_2to1 at 35( 1193) + 0 on 25;
+  architecture rtl of mux_4bit_2to1 at 49( 1638) + 0 on 26;
+  entity lab_main at 53( 1751) + 0 on 27;
+  architecture structural of lab_main at 69( 2318) + 0 on 28;

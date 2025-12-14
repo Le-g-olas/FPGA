@@ -1,0 +1,13 @@
+v 4
+file . "calc_tb.vhd" "80e962e0175eebbdd0bd1305e9bd4e464ffc0dae" "20251210161506.494":
+  entity calc_tb at 1( 0) + 0 on 129;
+  architecture behavioral of calc_tb at 9( 111) + 0 on 130;
+file . "calculator.vhd" "6e4092233ca0c72c0d439da5bf92960fc4f5b550" "20251210161506.491":
+  entity calculator at 1( 0) + 0 on 127;
+  architecture structural of calculator at 15( 377) + 0 on 128;
+file . "reg4.vhd" "19d704629a22daa225a23cc01c439657cfd44014" "20251210161506.491":
+  entity reg4 at 1( 0) + 0 on 125;
+  architecture behavioral of reg4 at 14( 285) + 0 on 126;
+file . "alu.vhd" "d1fd2fc1d5c73a1a4427791302aab0889bb07451" "20251210161506.491":
+  entity alu at 1( 0) + 0 on 123;
+  architecture behavioral of alu at 14( 332) + 0 on 124;
